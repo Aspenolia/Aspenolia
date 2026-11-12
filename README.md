@@ -26,7 +26,7 @@ $\color{#5C2F17}{\text{𝗶𝘯𝗳𝘱 6w5 𝘴𝗽𝟨. 𝗮𝘮𝗯𝘪𝘃�
 
 <p align="center"
 
-$\color{#4F0E06}{\text{AzureWrath irl, pts AzureWrath/Aspen (forsaken and voidtales fullfic.) ships and doubles strictly dni}}$
+$\color{#4F0E06}{\text{AzureWrath irl, THE AzureWrath/Aspen of pt. (forsaken and voidtales fullfic.) ships and doubles strictly dni}}$
 
 
 ![Alt Text](https://file.garden/anejofeTPXTQkEOz/Untitled928_20260920124605.png)
