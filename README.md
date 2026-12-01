@@ -1,3 +1,5 @@
+![](https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201172210.png)
+
 <div align="center">
   <details>
     <summary>${\text{\color{#E6E5E3} ♡˙°ʚᕱ⑅ᕱɞ°˙♡ }}$ </summary>
@@ -29,7 +31,7 @@ $\color{#5C2F17}{\text{𝗶𝘯𝗳𝘱 6w5 𝘴𝗽𝟨. 𝗮𝘮𝗯𝘪𝘃�
 $\color{#4F0E06}{\text{AzureWrath irl, THE AzureWrath/Aspen of pt. (forsaken and voidtales fullfic.) ships and doubles strictly dni}}$
 
 
-![Alt Text](https://file.garden/anejofeTPXTQkEOz/Untitled928_20260920124605.png)
+![](https://file.garden/anejofeTPXTQkEOz/Untitled1018_20261201182110.png)
 
 <p align="center"
   
@@ -120,3 +122,4 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
          
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31s3g5osfacsr3xi2jktb6ha3xna&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=5C2F17&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
+![](https://file.garden/anejofeTPXTQkEOz/Untitled1019_20261201183142.png)
