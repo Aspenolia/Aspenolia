@@ -11,7 +11,7 @@
      
 <p align="center"
    
-$\color{#C4BBB1}{\text{I'm hypersensitive w/emotions：laugh/get excited really easily but can also get upset really easily. }}$
+$\color{#C4BBB1}{\text{I'ო ჩყ𝗽𝗲𝗋ꜱ𝗲ղꜱı𝗍ı𝘃𝗲 ω/𝗲ო𝛐𝗍ı𝛐ղꜱ：ℓ⍺υֹׅ𝗴ჩ/𝗴𝗲𝗍 𝗲᥊ׁׅ𝗰ı𝗍𝗲ᑯ 𝗋𝗲⍺ℓℓყ 𝗲⍺ꜱıℓყ b͜υֹׅ𝗍 𝗰⍺ղ ⍺ℓꜱ𝛐 𝗴𝗲𝗍 υֹׅ𝗽ꜱ𝗲𝗍 𝗋𝗲⍺ℓℓყ 𝗲⍺ꜱıℓყ. }}$
 
 <p align="center"
 
@@ -20,7 +20,7 @@ $\color{#AD9A90}{\text{𝗦/𝗻𝘰𝗻𝘷𝗲𝘳𝗯𝘢𝗹 𝗺𝘰𝘀�
 
 <p align="center"
    
-$\color{#825435}{\text{when I'm with @FR1Z7 dniuf，i block FREELY. Dni if you claim yourself as ponytowns Azure/Aspen.}}$
+$\color{#825435}{\text{ωჩ𝗲ղ I'ო ωı𝗍ჩ @FR1Z7 ᑯղıυֹׅƒ，ı b͜ℓ𝛐𝗰𝗸 FREELY. Dղı ıƒ ყ𝛐υֹׅ 𝗰ℓ⍺ıო ყ𝛐υֹׅ𝗋ꜱ𝗲ℓƒ ⍺ꜱ 𝗽𝛐ղყ𝗍𝛐ωղꜱ Azׁׅ֬υֹׅ𝗋𝗲/Aꜱ𝗽𝗲ղ.}}$
 
 <p align="center"
    
@@ -43,7 +43,7 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
 
 <p align="center"
    
-   $\color{#825435}{\text{No inspo, copying, posting, or color picking on ANYTHING that I make, NO EXEPTIONS WHATSOEVER.}}$
+   $\color{#825435}{\text{N𝛐 ıղꜱ𝗽𝛐, 𝗰𝛐𝗽ყıղ𝗴, 𝗽𝛐ꜱ𝗍ıղ𝗴, 𝛐𝗋 𝗰𝛐ℓ𝛐𝗋 𝗽ı𝗰𝗸ıղ𝗴 𝛐ղ ANYTHING 𝗍ჩ⍺𝗍 I ო⍺𝗸𝗲, NO EXEPTIONS WHATSOEVER.}}$
 
    <p align="center"
       
