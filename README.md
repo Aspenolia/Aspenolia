@@ -120,6 +120,12 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
 
 [marvelous-pt](https://github.com/marvelous-pt)
 
+[pts-r0ttingeyes](https://github.com/pts-r0ttingeyes)
+
+[PonyTown-collective](https://github.com/PonyTown-collective)
+
+[pt-fandom](https://github.com/pt-fandom)
+
    </details>
 </div>
 
