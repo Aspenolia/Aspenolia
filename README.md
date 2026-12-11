@@ -36,7 +36,7 @@ $\color{#4F0E06}{\text{AzureWrath irl, THE AzureWrath/Aspen of pt. (forsaken and
 
 <p align="center"
   
-[<img src="https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201184842.png" width="280">](https://guns.lol/aspenolia)[<img src="https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201184826.png" width="280">](https://pronouns.cc/@sombraicwrath)[<img src="https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201184924.png" width="330">](https://www.roblox.com/users/5344868995/profile) 
+[<img src="https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201184842.png" width="210">](https://guns.lol/aspenolia)[<img src="https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261201184826.png" width="210">](https://pronouns.cc/@sombraicwrath)
 
 <p align="center"
    
