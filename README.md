@@ -32,7 +32,7 @@ $\color{#4F0E06}{\text{AzureWrath irl, THE AzureWrath/Aspen of pt. (forsaken and
 
 
 
-![](https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261211003833.png)
+![](https://file.garden/anejofeTPXTQkEOz/Untitled1017_20261211004228.png)
 
 <p align="center"
   
