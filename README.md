@@ -126,6 +126,8 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
 
 [pt-fandom](https://github.com/pt-fandom)
 
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans) I’m your biggest fan @FR1Z7 <3
+
    </details>
 </div>
 
