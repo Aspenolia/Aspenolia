@@ -128,6 +128,8 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
 
 [pt-hall-of-fans](https://github.com/pt-hall-of-fans) <3
 
+[SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)
+
    </details>
 </div>
 
