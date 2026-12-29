@@ -134,6 +134,8 @@ $\color{#5C2F17}{\text{ 𝘂𝘯𝘄𝘪𝗹𝘭𝗶𝘯𝗴. 𝘴𝘂𝘤𝗵 �
 
 [pt-of-jollyness](https://github.com/pt-of-jollyness)
 
+[pt-inferno](https://github.com/pt-inferno)
+
    </details>
 </div>
 
